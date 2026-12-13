@@ -1,25 +1,14 @@
 {
-  "generated": "2026-12-12T14:58:59",
+  "generated": "2026-12-13T13:43:33",
   "proxy": "(direct)",
   "items": [
-    {
-      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
-      "platform": "Zindi",
-      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
-      "prize": "$5 000 USD",
-      "deadline": "2026-12-13",
-      "participants": 1710,
-      "kind": "competition",
-      "org": "",
-      "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
-    },
     {
       "title": "Dis-Chem Product Data Enrichment Challenge",
       "platform": "Zindi",
       "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
       "prize": "$5 000 USD",
       "deadline": "2026-12-13",
-      "participants": 967,
+      "participants": 982,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -30,7 +19,7 @@
       "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
       "prize": "$5 000 USD",
       "deadline": "2026-12-13",
-      "participants": 935,
+      "participants": 943,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -41,7 +30,18 @@
       "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
       "prize": "$2 500 USD",
       "deadline": "2026-12-13",
-      "participants": 801,
+      "participants": 812,
+      "kind": "competition",
+      "org": "",
+      "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
+    },
+    {
+      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+      "platform": "Zindi",
+      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "prize": "$5 000 USD",
+      "deadline": "2026-12-13",
+      "participants": 1722,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -52,7 +52,7 @@
       "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
       "prize": "$40 000 USD",
       "deadline": "2026-12-14",
-      "participants": 1290,
+      "participants": 1325,
       "kind": "competition",
       "org": "IEEE Humanitarian Technologies x UNDP",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -63,7 +63,7 @@
       "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
       "prize": "$50,000",
       "deadline": "2026-12-14",
-      "participants": 7300,
+      "participants": 7326,
       "kind": "competition",
       "org": "Enveda",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -74,7 +74,7 @@
       "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
       "prize": "$400,000",
       "deadline": "2027-01-05",
-      "participants": 249,
+      "participants": 257,
       "kind": "competition",
       "org": "Google",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -85,7 +85,7 @@
       "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
       "prize": "$100,000",
       "deadline": "2027-01-06",
-      "participants": 1040,
+      "participants": 1062,
       "kind": "competition",
       "org": "The National Football League",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -96,7 +96,7 @@
       "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
       "prize": "€25 000 EUR",
       "deadline": "2027-01-13",
-      "participants": 1003,
+      "participants": 1036,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -107,7 +107,7 @@
       "url": "https://www.kaggle.com/competitions/name-that-llm",
       "prize": "$50,000",
       "deadline": "2027-01-14",
-      "participants": 9209,
+      "participants": 9351,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -118,7 +118,7 @@
       "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
       "prize": "$150,000",
       "deadline": "2027-01-20",
-      "participants": 4678,
+      "participants": 4743,
       "kind": "competition",
       "org": "Google Quantum AI",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -129,7 +129,7 @@
       "url": "https://www.kaggle.com/competitions/santa-2026",
       "prize": "$50,000",
       "deadline": "2027-01-28",
-      "participants": 5579,
+      "participants": 5695,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -140,7 +140,7 @@
       "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
       "prize": "€30 000 EUR",
       "deadline": "2027-02-05",
-      "participants": 764,
+      "participants": 786,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -151,7 +151,7 @@
       "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
       "prize": "$10 000 USD",
       "deadline": "2027-02-14",
-      "participants": 919,
+      "participants": 945,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -162,7 +162,7 @@
       "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
       "prize": "$10 000 USD",
       "deadline": "2027-02-14",
-      "participants": 580,
+      "participants": 604,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -173,7 +173,7 @@
       "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
       "prize": "$380,000",
       "deadline": "2027-02-23",
-      "participants": 26,
+      "participants": 33,
       "kind": "prize",
       "org": "DrivenData",
       "note": "公益数据科学赛 · 注意个别赛为美国联邦资助(如 American-Made 系列)需自查资格"
@@ -184,7 +184,7 @@
       "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
       "prize": "$1 000 USD",
       "deadline": "2027-03-01",
-      "participants": 167,
+      "participants": 197,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -195,7 +195,7 @@
       "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
       "prize": "$50,000",
       "deadline": "2027-03-01",
-      "participants": 2456,
+      "participants": 2549,
       "kind": "competition",
       "org": "GARC (Generalist Agent Research Collective)",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -206,7 +206,7 @@
       "url": "https://www.kaggle.com/competitions/squares-in-squares",
       "prize": "$50,000",
       "deadline": "2027-07-18",
-      "participants": 3038,
+      "participants": 3067,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -426,7 +426,7 @@
       "url": "https://hackerone.com/meesho_bbp",
       "prize": "$50 起 · 均 $150-200",
       "deadline": null,
-      "participants": 64,
+      "participants": 67,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
