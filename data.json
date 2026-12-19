@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:44:56",
+  "generated": "2026-12-19T05:35:23",
   "proxy": "(direct)",
   "items": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
       "prize": "$400,000",
       "deadline": "2027-01-05",
-      "participants": 317,
+      "participants": 342,
       "kind": "competition",
       "org": "Google",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -19,7 +19,7 @@
       "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
       "prize": "$100,000",
       "deadline": "2027-01-06",
-      "participants": 1193,
+      "participants": 1223,
       "kind": "competition",
       "org": "The National Football League",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -30,7 +30,7 @@
       "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
       "prize": "€25 000 EUR",
       "deadline": "2027-01-13",
-      "participants": 1234,
+      "participants": 1265,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -41,7 +41,7 @@
       "url": "https://www.kaggle.com/competitions/name-that-llm",
       "prize": "$50,000",
       "deadline": "2027-01-14",
-      "participants": 10164,
+      "participants": 10330,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -52,7 +52,7 @@
       "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
       "prize": "$150,000",
       "deadline": "2027-01-20",
-      "participants": 5123,
+      "participants": 5193,
       "kind": "competition",
       "org": "Google Quantum AI",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -63,7 +63,7 @@
       "url": "https://www.kaggle.com/competitions/santa-2026",
       "prize": "$50,000",
       "deadline": "2027-01-28",
-      "participants": 6434,
+      "participants": 6594,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -74,7 +74,7 @@
       "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
       "prize": "€30 000 EUR",
       "deadline": "2027-02-05",
-      "participants": 940,
+      "participants": 970,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -85,18 +85,7 @@
       "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
       "prize": "$10 000 USD",
       "deadline": "2027-02-14",
-      "participants": 1078,
-      "kind": "competition",
-      "org": "",
-      "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
-    },
-    {
-      "title": "Green Rising Methane Innovation Challenge",
-      "platform": "Zindi",
-      "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
-      "prize": "$10 000 USD",
-      "deadline": "2027-02-14",
-      "participants": 760,
+      "participants": 1096,
       "kind": "competition",
       "org": "",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -107,7 +96,7 @@
       "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
       "prize": "$380,000",
       "deadline": "2027-02-23",
-      "participants": 237,
+      "participants": 257,
       "kind": "prize",
       "org": "DrivenData",
       "note": "公益数据科学赛 · 注意个别赛为美国联邦资助(如 American-Made 系列)需自查资格"
@@ -118,7 +107,7 @@
       "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
       "prize": "$50,000",
       "deadline": "2027-02-28",
-      "participants": 67,
+      "participants": 94,
       "kind": "competition",
       "org": "PetFinder.my",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -129,7 +118,7 @@
       "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
       "prize": "$1 000 USD",
       "deadline": "2027-03-01",
-      "participants": 335,
+      "participants": 364,
       "kind": "competition",
       "org": "ITU",
       "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
@@ -140,7 +129,7 @@
       "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
       "prize": "$50,000",
       "deadline": "2027-03-01",
-      "participants": 3012,
+      "participants": 3090,
       "kind": "competition",
       "org": "GARC (Generalist Agent Research Collective)",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -151,10 +140,21 @@
       "url": "https://www.kaggle.com/competitions/novartis-breastcancer",
       "prize": "$50,000",
       "deadline": "2027-03-18",
-      "participants": 522,
+      "participants": 1476,
       "kind": "competition",
       "org": "Novartis",
       "note": "公开榜 · 奖金与规则以比赛页为准"
+    },
+    {
+      "title": "Green Rising Methane Innovation Challenge",
+      "platform": "Zindi",
+      "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
+      "prize": "$10 000 USD",
+      "deadline": "2027-04-18",
+      "participants": 802,
+      "kind": "competition",
+      "org": "",
+      "note": "公开榜 · 规则页确认 Eligibility（个别赛限国别）"
     },
     {
       "title": "Squares in Squares",
@@ -162,7 +162,7 @@
       "url": "https://www.kaggle.com/competitions/squares-in-squares",
       "prize": "$50,000",
       "deadline": "2027-07-18",
-      "participants": 3278,
+      "participants": 3322,
       "kind": "competition",
       "org": "Kaggle",
       "note": "公开榜 · 奖金与规则以比赛页为准"
@@ -195,7 +195,7 @@
       "url": "https://hackerone.com/corporatetools",
       "prize": "$4,000 起 · 均 $375-417",
       "deadline": null,
-      "participants": 346,
+      "participants": 347,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
@@ -248,9 +248,9 @@
       "title": "d-you App & German EUDI Wallet Ecosystem",
       "platform": "HackerOne",
       "url": "https://hackerone.com/common_codes",
-      "prize": "$50 起 · 均 $1,500-2,075",
+      "prize": "$50 起 · 均 $1,650-2,500",
       "deadline": null,
-      "participants": 10,
+      "participants": 11,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
@@ -272,7 +272,7 @@
       "url": "https://hackerone.com/box_private",
       "prize": "$150 起 · 均 $500-750",
       "deadline": null,
-      "participants": 280,
+      "participants": 293,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
@@ -316,7 +316,7 @@
       "url": "https://hackerone.com/anthropic",
       "prize": "$50 起 · 均 $600-1,200",
       "deadline": null,
-      "participants": 566,
+      "participants": 569,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
@@ -382,7 +382,7 @@
       "url": "https://hackerone.com/twilio",
       "prize": "$50 起 · 均 $200-300",
       "deadline": null,
-      "participants": 3145,
+      "participants": 3146,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
@@ -536,7 +536,7 @@
       "url": "https://hackerone.com/audible",
       "prize": "$50 起 · 均 $600-600",
       "deadline": null,
-      "participants": 85,
+      "participants": 86,
       "kind": "bounty",
       "org": "HackerOne",
       "note": "漏洞赏金（持续开放）· 严格限定各项目 scope 内测试"
